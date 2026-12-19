@@ -6,7 +6,7 @@ I build web apps, APIs and the data systems behind them, mostly for retail teams
 
 🟢 Open to **AI/ML engineer, applied AI and full stack + AI** roles.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-kewal--b-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kewal-b-11823916a/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-kewal.netlify.app-2bbc8a?style=flat&logo=netlify&logoColor=white)](https://kewal.netlify.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-kewal--b-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kewal-b-11823916a/)
 
 ---
 
